@@ -1,7 +1,7 @@
 # Project ADOPSE
 
 * [Roles](Roles)
-* Meetings
+* [Meetings](Meetings)
 * Requirements
 * Diagrams
 * UX/UI
