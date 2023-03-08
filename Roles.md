@@ -1,3 +1,5 @@
+The following table lists all the members of the teem and their assigned roles
+
 |Name  | Roles |
 |--|--|
 | Τσελάνι Βασίλειος | Project Manager, Backend Developer |
