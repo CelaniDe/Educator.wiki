@@ -2,6 +2,6 @@
 
 * [Roles](Roles)
 * [Meetings](Meetings)
-* [Responsibilities]Requirements - Responsibilities
+* [Requirements - Responsibilities](Responsibilities)
 * Diagrams
 * UX/UI
