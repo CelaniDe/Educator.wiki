@@ -1,8 +1,5 @@
-## Project managment
-Excel link https://docs.google.com/spreadsheets/d/1cCJC3qaWkDWVEPkwp7py6i9lskQBGhpG/edit#gid=1079032614
-
 ## Responsibilities
-
+Excel link https://docs.google.com/spreadsheets/d/1cCJC3qaWkDWVEPkwp7py6i9lskQBGhpG/edit#gid=1079032614
 Below is a table listing the team members and their responsibilities
 
 | Members | Responsibilities|
