@@ -4,5 +4,5 @@
 * [Meetings](Meetings)
 * [Requirements - Responsibilities](Responsibilities)
 * Diagrams
-* [UX/UI](Figma Link)
+* [Figma Link](UX/UI)
 * [Website](https://adopse.thankarezos.com/)
